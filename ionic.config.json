@@ -1,0 +1,7 @@
+{
+  "name": "jwtCS103014",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
